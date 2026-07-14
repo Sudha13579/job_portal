@@ -1,0 +1,42 @@
+
+
+# ==============================
+# Backend
+# ==============================
+
+fastapi==0.115.0
+uvicorn==0.30.6
+
+# Database
+sqlalchemy==2.0.35
+psycopg2-binary==2.9.9
+
+# Validation
+pydantic==2.9.2
+email-validator==2.2.0
+
+# Environment Variables
+python-dotenv==1.0.1
+
+# Authentication
+passlib[bcrypt]==1.7.4
+bcrypt==4.2.0
+
+# Multipart Form Data
+python-multipart==0.0.12
+
+# UUID
+uuid6==2024.7.10
+
+# ==============================
+# Frontend
+# ==============================
+
+streamlit==1.38.0
+requests==2.32.3
+
+# ==============================
+# Utilities
+# ==============================
+
+typing_extensions==4.12.2

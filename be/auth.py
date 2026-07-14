@@ -1,0 +1,40 @@
+
+from passlib.context import CryptContext
+
+# =====================================================
+# Password Hashing Configuration
+# =====================================================
+
+pwd_context = CryptContext(
+    schemes=["bcrypt"],
+    deprecated="auto"
+)
+
+# =====================================================
+# Hash Password
+# =====================================================
+
+def hash_password(password: str) -> str:
+    """
+    Convert plain password into hashed password
+    """
+
+    return pwd_context.hash(password)
+
+
+# =====================================================
+# Verify Password
+# =====================================================
+
+def verify_password(
+    plain_password: str,
+    hashed_password: str
+) -> bool:
+    """
+    Verify user password during login
+    """
+
+    return pwd_context.verify(
+        plain_password,
+        hashed_password
+    )
